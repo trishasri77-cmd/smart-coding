@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart Coding Platform</title>
+
+  <link rel="stylesheet" href="style.css"/>
+
+  <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    rel="stylesheet"
+  />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">CodeAI</div>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#editor">Editor</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="menu-btn">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Code Smarter with AI</h1>
+
+      <p>
+        Learn faster, debug instantly, and build projects using the power of AI.
+      </p>
+
+      <div class="hero-buttons">
+        <button class="glow-btn">Start Coding</button>
+        <button class="outline-btn">Watch Demo</button>
+      </div>
+    </div>
+
+    <div class="floating-card card1">
+      <i class="fas fa-code"></i>
+      AI Assistant
+    </div>
+
+    <div class="floating-card card2">
+      <i class="fas fa-bug"></i>
+      Bug Detection
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <h2 class="section-title">Features</h2>
+
+    <div class="feature-grid">
+
+      <div class="feature-card reveal">
+        <i class="fas fa-robot"></i>
+        <h3>AI Code Assistant</h3>
+        <p>Generate and improve code instantly.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <i class="fas fa-bolt"></i>
+        <h3>Smart Autocomplete</h3>
+        <p>Write faster with intelligent suggestions.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <i class="fas fa-bug"></i>
+        <h3>Error Detection</h3>
+        <p>Catch issues before deployment.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <i class="fas fa-users"></i>
+        <h3>Live Collaboration</h3>
+        <p>Collaborate with developers in real time.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <i class="fas fa-lightbulb"></i>
+        <h3>Code Explanation</h3>
+        <p>Understand complex code instantly.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <i class="fas fa-layer-group"></i>
+        <h3>Multi-language</h3>
+        <p>Supports all major programming languages.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CODE EDITOR -->
+  <section class="editor-section" id="editor">
+
+    <h2 class="section-title">Interactive Code Editor</h2>
+
+    <div class="editor">
+
+      <div class="editor-top">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <pre id="typing-code"></pre>
+
+      <button class="run-btn">Run Code</button>
+
+      <div class="terminal">
+        <p>> Hello Developer 🚀</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- DASHBOARD -->
+  <section class="dashboard">
+
+    <h2 class="section-title">Your Progress</h2>
+
+    <div class="stats-grid">
+
+      <div class="stat-card">
+        <h3 class="counter" data-target="1200">0</h3>
+        <p>Problems Solved</p>
+      </div>
+
+      <div class="stat-card">
+        <h3 class="counter" data-target="850">0</h3>
+        <p>AI Suggestions Used</p>
+      </div>
+
+      <div class="stat-card">
+        <h3 class="counter" data-target="365">0</h3>
+        <p>Coding Streak</p>
+      </div>
+
+      <div class="stat-card">
+        <h3 class="counter" data-target="74">0</h3>
+        <p>Projects Built</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- COURSES -->
+  <section class="courses">
+
+    <h2 class="section-title">Learning Tracks</h2>
+
+    <div class="course-grid">
+
+      <div class="course-card">Web Development</div>
+      <div class="course-card">DSA & Algorithms</div>
+      <div class="course-card">AI & Machine Learning</div>
+      <div class="course-card">Competitive Programming</div>
+      <div class="course-card">Backend Development</div>
+
+    </div>
+
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+
+    <h2 class="section-title">Testimonials</h2>
+
+    <div class="testimonial-grid">
+
+      <div class="testimonial-card">
+        <p>"This platform boosted my coding productivity massively."</p>
+        <h4>- Alex</h4>
+      </div>
+
+      <div class="testimonial-card">
+        <p>"The AI assistant feels like a real mentor."</p>
+        <h4>- Sarah</h4>
+      </div>
+
+      <div class="testimonial-card">
+        <p>"Perfect for beginners and professionals."</p>
+        <h4>- John</h4>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+
+    <h2 class="section-title">Pricing Plans</h2>
+
+    <div class="pricing-grid">
+
+      <div class="price-card">
+        <h3>Free</h3>
+        <h1>$0</h1>
+        <p>Basic coding tools</p>
+      </div>
+
+      <div class="price-card featured">
+        <h3>Pro</h3>
+        <h1>$19</h1>
+        <p>Advanced AI features</p>
+      </div>
+
+      <div class="price-card">
+        <h3>Enterprise</h3>
+        <h1>$99</h1>
+        <p>Full team solutions</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+
+    <h2 class="section-title">FAQ</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">
+        Is this platform beginner friendly?
+      </div>
+
+      <div class="faq-answer">
+        Yes, absolutely beginner friendly.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">
+        Does it support multiple languages?
+      </div>
+
+      <div class="faq-answer">
+        Yes, it supports all major programming languages.
+      </div>
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+
+    <h2 class="section-title">Contact Us</h2>
+
+    <form class="contact-form">
+
+      <input type="text" placeholder="Your Name"/>
+
+      <input type="email" placeholder="Your Email"/>
+
+      <textarea placeholder="Message"></textarea>
+
+      <button class="glow-btn">Send Message</button>
+
+    </form>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 CodeAI. All Rights Reserved.</p>
+
+    <div class="socials">
+      <i class="fab fa-github"></i>
+      <i class="fab fa-linkedin"></i>
+      <i class="fab fa-twitter"></i>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
